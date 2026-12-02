@@ -1,0 +1,12 @@
+{
+  "name": "topchef",
+  "version": "1.0.0",
+  "description": "TopChef website",
+  "scripts": {
+    "sitemap": "node scripts/gen-sitemap.js",
+    "export": "node scripts/gen-sitemap.js && php artisan site:export",
+    "deploy": "npm run sitemap && git add . && git commit -m \"Auto-update sitemap\" && git push origin dev",
+    "site:close": "node scripts/indexing.js close",
+    "site:open": "node scripts/indexing.js open"
+  }
+}

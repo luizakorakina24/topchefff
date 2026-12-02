@@ -1,0 +1,53 @@
+# SEO: ключевые запросы, заголовки и описания
+
+Ключевые запросы ниже подобраны как **кандидаты**. Частоту и конкуренцию нужно проверить в Яндекс Вордстате (wordstat.yandex.ru) и в Яндекс Вебмастере, у меня доступа к этим данным нет. Для отчёта: вставьте скриншот Вордстата с частотой по каждому основному запросу.
+
+Тег `<meta name="keywords">` не используется (поисковики его не учитывают), запросы работают через title, H1, описание, заголовки h2 и alt.
+
+## Русская версия
+
+| Страница | Адрес | Основной запрос | Дополнительные запросы |
+|---|---|---|---|
+| home | `/` | доставка обедов Краснодар | комплексные обеды Краснодар; заказать обеды в офис Краснодар; бизнес-ланч с доставкой Краснодар; обеды на заказ Краснодар; доставка комплексных обедов |
+| menu | `/menu` | меню комплексных обедов | комплексные обеды цена Краснодар; обеды стандарт бизнес премиум; выпечка на заказ Краснодар; капкейки Краснодар; готовые обеды с доставкой меню |
+| promo | `/promo` | акции доставка обедов Краснодар | скидки на обеды Краснодар; скидка на день рождения кафе; скидка при самовывозе обеды |
+| services | `/services` | кейтеринг Краснодар | фуршет Краснодар заказать; кофе-брейк с доставкой Краснодар; питание для строителей Краснодар; питание для съёмочных групп; обеды для детских садов и школ; доставка обедов в офис |
+| jobs | `/jobs` | вакансии повар Краснодар | работа помощником повара Краснодар; вакансии курьер Краснодар; работа администратором общепит Краснодар |
+| privacy | `/privacy` | (служебная страница) | не продвигается |
+| agreement | `/agreement` | (служебная страница) | не продвигается |
+
+## Title, H1 и description (русская версия)
+
+| Адрес | Title (длина) | H1 | Description (длина) |
+|---|---|---|---|
+| `/` | TopChef — Доставка комплексных обедов в Краснодаре (50) | Доставка вкусных обедов | Доставка комплексных обедов в Краснодаре от 250 руб.: бесплатная доставка от 5 порций, свежие обеды каждый день без выходных. Закажите на сайте TopChef. (152) |
+| `/menu` | Меню обедов, напитков и кондитерских изделий — TopChef (54) | Меню обедов, напитков и кондитерских изделий | Подробное меню комплексных обедов, супов, закусок, соусов, напитков и кондитерских изделий от TopChef. Свежая выпечка и доставка по Краснодару. (143) |
+| `/promo` | Акции и скидки на обеды в Краснодаре — TopChef (46) | Акции и скидки TopChef на доставку обедов | Акции TopChef в Краснодаре: скидка на день рождения, скидка при самовывозе и накопительная система. Выгодные условия на доставку комплексных обедов. (148) |
+| `/services` | Доставка обедов, кейтеринг и фуршеты в Краснодаре — TopChef (59) | Доставка обедов, кейтеринг и фуршеты в Краснодаре | Услуги TopChef в Краснодаре: доставка обедов в офис, школы и сады, питание для строителей и съёмочных групп, кейтеринг и фуршеты. (129) |
+| `/jobs` | Вакансии: повара, курьеры, администраторы — TopChef (51) | (H1 страницы вакансий, без изменений) | Вакансии TopChef в Краснодаре: требуются повара, помощники повара, курьеры, администраторы и менеджеры. Стабильная работа в растущей команде. (141) |
+| `/privacy` | Политика конфиденциальности — TopChef (37) | (без изменений) | Политика конфиденциальности TopChef: какие персональные данные мы собираем, зачем, как храним и защищаем их в соответствии с 152-ФЗ. (132) |
+| `/agreement` | Согласие на обработку персональных данных — TopChef (51) | (без изменений) | Согласие на обработку персональных данных при отправке заявки на сайте TopChef: перечень данных, цели обработки и порядок отзыва согласия. (138) |
+
+## Английская версия
+
+| Адрес | Title | Description |
+|---|---|---|
+| `/en` | TopChef — Set lunch delivery in Krasnodar (41) | Set lunch delivery in Krasnodar from 250 RUB: free delivery from 5 portions, fresh lunches every day, no days off. Order on the TopChef website. (144) |
+| `/en/menu` | Menu of lunches, drinks and pastries — TopChef (46) | Full TopChef menu: set lunches, soups, starters, sauces, drinks and pastries. Fresh baking and delivery across Krasnodar. (121) |
+| `/en/promo` | Promotions and discounts on lunches in Krasnodar — TopChef (58) | TopChef promotions in Krasnodar: birthday discount, pick-up discount and a loyalty program. Great terms on set lunch delivery. (126) |
+| `/en/services` | Lunch delivery, catering and buffets in Krasnodar — TopChef (59) | TopChef services in Krasnodar: lunch delivery to offices, schools and kindergartens, meals for builders and film crews, catering and buffets. (141) |
+| `/en/jobs` | Jobs: cooks, couriers, administrators — TopChef (47) | TopChef jobs in Krasnodar: we are hiring cooks, cook's assistants, couriers, administrators and managers. Stable work in a growing team. (136) |
+| `/en/privacy` | Privacy policy — TopChef (24) | TopChef privacy policy: what personal data we collect, why, and how we store and protect it in accordance with Federal Law 152-FZ. (130) |
+| `/en/agreement` | Consent to personal data processing — TopChef (45) | Consent to personal data processing when submitting a request on the TopChef website: list of data, purposes of processing and how to withdraw consent. (151) |
+
+## Что реализовано в проекте
+
+- Уникальные `title`, `description` и один `H1` на каждой странице (проверяется тестом `PagesTest`).
+- Все `<img>` имеют непустой `alt` (на русском и английском).
+- `canonical` на чистый адрес (без `.html`), `hreflang` ru/en для главной и меню, Open Graph.
+- JSON-LD: `LocalBusiness` (все страницы), `BreadcrumbList` (все страницы), `FoodEstablishment` + `Menu` → `MenuSection` → `MenuItem` с ценами (страница меню, 28 позиций, 8 разделов).
+- `sitemap.xml` с hreflang, `rss.xml`, `robots.txt`; открытие и закрытие индексации одной командой (`npm run site:open` / `site:close`).
+- Старые адреса `/menu.html` и т.п. отдают 301-редирект на чистые.
+
+## Проверка разметки
+Проверьте страницу меню в валидаторе Schema.org (validator.schema.org) и в «Проверке микроразметки» Яндекса; приложите скриншоты к отчёту.
